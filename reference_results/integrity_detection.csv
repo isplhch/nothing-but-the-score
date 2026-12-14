@@ -1,0 +1,5 @@
+protocol,variant,n,trials,honest_correct,wrong_accepted_substitution,wrong_accepted_negation,wrong_accepted_replay,accepted_garbage,wrong_accepted_scale2,wrong_accepted_replay_freshz,wrong_accepted_ct_tamper
+L-DP,plain,16,50,50,50,50,50,0,4,0,0
+L-DP,tagged,16,50,50,0,0,0,0,0,0,0
+HA-DP,plain,16,50,50,50,50,50,0,9,0,0
+HA-DP,tagged,16,50,50,0,0,0,0,0,0,0

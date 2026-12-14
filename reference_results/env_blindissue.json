@@ -1,0 +1,10 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+  "logical_cores": 16,
+  "max_heap_mb": 4096,
+  "java": "21.0.13.1 (OpenJDK 64-Bit Server VM)",
+  "os": "Linux 6.18.58.1-microsoft-standard-WSL2 amd64",
+  "library": "JPBC 2.0.0 (pure Java, PBC wrapper disabled)",
+  "curve": "Type D MNT224 (params/d224.properties), embedding degree 6",
+  "timestamp": "2026-12-11T15:11:49.030104793+09:00"
+}

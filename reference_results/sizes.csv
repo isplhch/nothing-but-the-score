@@ -1,0 +1,173 @@
+protocol,n,message,route,elements,bytes,bytes_compressed
+-,0,element_G1,-,1,56,29
+-,0,element_G2,-,1,168,85
+-,0,element_GT,-,1,168,168
+-,0,element_Zr,-,1,28,28
+L-DP,16,query_y_plus_tpk,EC->DP,17,88,61
+L-DP,16,token,DP->CP,17,952,493
+L-DP,16,ct_out,CP->EC,2,336,336
+L-DP,16,ciphertext_per_record,DP->CP (offline),17,2856,1445
+L-DP,16,baseline_download_ct_and_key,CP->EC + DP->EC,34,3808,1938
+L-DP,16,blind_mask_ciphertexts,CP->DP (offline),32,1792,928
+L-DP,16,blind_hatA,DP->CP (offline),16,896,464
+L-DP,16,blind_masked_query_u_plus_tpk,EC->DP,17,504,477
+L-DP,16,blind_token_parts,DP->CP,17,952,493
+L-DP,16,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,16,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",184,30912,30912
+L-DP,16,ec_public_params,EC memory (once),1,1403,1376
+L-DP,16,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",16,448,448
+L-DP,16,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+L-DP,32,query_y_plus_tpk,EC->DP,33,120,93
+L-DP,32,token,DP->CP,33,1848,957
+L-DP,32,ct_out,CP->EC,2,336,336
+L-DP,32,ciphertext_per_record,DP->CP (offline),33,5544,2805
+L-DP,32,baseline_download_ct_and_key,CP->EC + DP->EC,66,7392,3762
+L-DP,32,blind_mask_ciphertexts,CP->DP (offline),64,3584,1856
+L-DP,32,blind_hatA,DP->CP (offline),32,1792,928
+L-DP,32,blind_masked_query_u_plus_tpk,EC->DP,33,952,925
+L-DP,32,blind_token_parts,DP->CP,33,1848,957
+L-DP,32,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,32,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",186,31248,31248
+L-DP,32,ec_public_params,EC memory (once),1,1403,1376
+L-DP,32,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",32,896,896
+L-DP,32,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+L-DP,64,query_y_plus_tpk,EC->DP,65,184,157
+L-DP,64,token,DP->CP,65,3640,1885
+L-DP,64,ct_out,CP->EC,2,336,336
+L-DP,64,ciphertext_per_record,DP->CP (offline),65,10920,5525
+L-DP,64,baseline_download_ct_and_key,CP->EC + DP->EC,130,14560,7410
+L-DP,64,blind_mask_ciphertexts,CP->DP (offline),128,7168,3712
+L-DP,64,blind_hatA,DP->CP (offline),64,3584,1856
+L-DP,64,blind_masked_query_u_plus_tpk,EC->DP,65,1848,1821
+L-DP,64,blind_token_parts,DP->CP,65,3640,1885
+L-DP,64,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,64,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",187,31416,31416
+L-DP,64,ec_public_params,EC memory (once),1,1403,1376
+L-DP,64,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",64,1792,1792
+L-DP,64,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+L-DP,128,query_y_plus_tpk,EC->DP,129,312,285
+L-DP,128,token,DP->CP,129,7224,3741
+L-DP,128,ct_out,CP->EC,2,336,336
+L-DP,128,ciphertext_per_record,DP->CP (offline),129,21672,10965
+L-DP,128,baseline_download_ct_and_key,CP->EC + DP->EC,258,28896,14706
+L-DP,128,blind_mask_ciphertexts,CP->DP (offline),256,14336,7424
+L-DP,128,blind_hatA,DP->CP (offline),128,7168,3712
+L-DP,128,blind_masked_query_u_plus_tpk,EC->DP,129,3640,3613
+L-DP,128,blind_token_parts,DP->CP,129,7224,3741
+L-DP,128,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,128,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",190,31920,31920
+L-DP,128,ec_public_params,EC memory (once),1,1403,1376
+L-DP,128,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",128,3584,3584
+L-DP,128,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+L-DP,256,query_y_plus_tpk,EC->DP,257,568,541
+L-DP,256,token,DP->CP,257,14392,7453
+L-DP,256,ct_out,CP->EC,2,336,336
+L-DP,256,ciphertext_per_record,DP->CP (offline),257,43176,21845
+L-DP,256,baseline_download_ct_and_key,CP->EC + DP->EC,514,57568,29298
+L-DP,256,blind_mask_ciphertexts,CP->DP (offline),512,28672,14848
+L-DP,256,blind_hatA,DP->CP (offline),256,14336,7424
+L-DP,256,blind_masked_query_u_plus_tpk,EC->DP,257,7224,7197
+L-DP,256,blind_token_parts,DP->CP,257,14392,7453
+L-DP,256,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,256,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",193,32424,32424
+L-DP,256,ec_public_params,EC memory (once),1,1403,1376
+L-DP,256,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",256,7168,7168
+L-DP,256,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+L-DP,512,query_y_plus_tpk,EC->DP,513,1080,1053
+L-DP,512,token,DP->CP,513,28728,14877
+L-DP,512,ct_out,CP->EC,2,336,336
+L-DP,512,ciphertext_per_record,DP->CP (offline),513,86184,43605
+L-DP,512,baseline_download_ct_and_key,CP->EC + DP->EC,1026,114912,58482
+L-DP,512,blind_mask_ciphertexts,CP->DP (offline),1024,57344,29696
+L-DP,512,blind_hatA,DP->CP (offline),512,28672,14848
+L-DP,512,blind_masked_query_u_plus_tpk,EC->DP,513,14392,14365
+L-DP,512,blind_token_parts,DP->CP,513,28728,14877
+L-DP,512,ec_state_z_tpk,EC memory (per blinding factor),2,84,57
+L-DP,512,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",198,33264,33264
+L-DP,512,ec_public_params,EC memory (once),1,1403,1376
+L-DP,512,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",512,14336,14336
+L-DP,512,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,16,query_y_plus_tpk,EC->DP,17,200,117
+HA-DP,16,token,DP->CP,38,6384,3230
+HA-DP,16,ct_out,CP->EC,2,336,336
+HA-DP,16,ciphertext_per_record,DP->CP (offline),38,2128,1102
+HA-DP,16,baseline_download_ct_and_key,CP->EC + DP->EC,76,8512,4332
+HA-DP,16,blind_mask_ciphertexts,CP->DP (offline),32,5376,2720
+HA-DP,16,blind_hatA,DP->CP (offline),36,6048,3060
+HA-DP,16,blind_masked_query_u_plus_tpk,EC->DP,17,616,533
+HA-DP,16,blind_token_parts,DP->CP,38,6384,3230
+HA-DP,16,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,16,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",184,30912,30912
+HA-DP,16,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,16,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",16,448,448
+HA-DP,16,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,32,query_y_plus_tpk,EC->DP,33,232,149
+HA-DP,32,token,DP->CP,70,11760,5950
+HA-DP,32,ct_out,CP->EC,2,336,336
+HA-DP,32,ciphertext_per_record,DP->CP (offline),70,3920,2030
+HA-DP,32,baseline_download_ct_and_key,CP->EC + DP->EC,140,15680,7980
+HA-DP,32,blind_mask_ciphertexts,CP->DP (offline),64,10752,5440
+HA-DP,32,blind_hatA,DP->CP (offline),68,11424,5780
+HA-DP,32,blind_masked_query_u_plus_tpk,EC->DP,33,1064,981
+HA-DP,32,blind_token_parts,DP->CP,70,11760,5950
+HA-DP,32,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,32,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",186,31248,31248
+HA-DP,32,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,32,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",32,896,896
+HA-DP,32,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,64,query_y_plus_tpk,EC->DP,65,296,213
+HA-DP,64,token,DP->CP,134,22512,11390
+HA-DP,64,ct_out,CP->EC,2,336,336
+HA-DP,64,ciphertext_per_record,DP->CP (offline),134,7504,3886
+HA-DP,64,baseline_download_ct_and_key,CP->EC + DP->EC,268,30016,15276
+HA-DP,64,blind_mask_ciphertexts,CP->DP (offline),128,21504,10880
+HA-DP,64,blind_hatA,DP->CP (offline),132,22176,11220
+HA-DP,64,blind_masked_query_u_plus_tpk,EC->DP,65,1960,1877
+HA-DP,64,blind_token_parts,DP->CP,134,22512,11390
+HA-DP,64,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,64,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",187,31416,31416
+HA-DP,64,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,64,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",64,1792,1792
+HA-DP,64,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,128,query_y_plus_tpk,EC->DP,129,424,341
+HA-DP,128,token,DP->CP,262,44016,22270
+HA-DP,128,ct_out,CP->EC,2,336,336
+HA-DP,128,ciphertext_per_record,DP->CP (offline),262,14672,7598
+HA-DP,128,baseline_download_ct_and_key,CP->EC + DP->EC,524,58688,29868
+HA-DP,128,blind_mask_ciphertexts,CP->DP (offline),256,43008,21760
+HA-DP,128,blind_hatA,DP->CP (offline),260,43680,22100
+HA-DP,128,blind_masked_query_u_plus_tpk,EC->DP,129,3752,3669
+HA-DP,128,blind_token_parts,DP->CP,262,44016,22270
+HA-DP,128,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,128,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",190,31920,31920
+HA-DP,128,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,128,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",128,3584,3584
+HA-DP,128,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,256,query_y_plus_tpk,EC->DP,257,680,597
+HA-DP,256,token,DP->CP,518,87024,44030
+HA-DP,256,ct_out,CP->EC,2,336,336
+HA-DP,256,ciphertext_per_record,DP->CP (offline),518,29008,15022
+HA-DP,256,baseline_download_ct_and_key,CP->EC + DP->EC,1036,116032,59052
+HA-DP,256,blind_mask_ciphertexts,CP->DP (offline),512,86016,43520
+HA-DP,256,blind_hatA,DP->CP (offline),516,86688,43860
+HA-DP,256,blind_masked_query_u_plus_tpk,EC->DP,257,7336,7253
+HA-DP,256,blind_token_parts,DP->CP,518,87024,44030
+HA-DP,256,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,256,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",193,32424,32424
+HA-DP,256,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,256,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",256,7168,7168
+HA-DP,256,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
+HA-DP,512,query_y_plus_tpk,EC->DP,513,1192,1109
+HA-DP,512,token,DP->CP,1030,173040,87550
+HA-DP,512,ct_out,CP->EC,2,336,336
+HA-DP,512,ciphertext_per_record,DP->CP (offline),1030,57680,29870
+HA-DP,512,baseline_download_ct_and_key,CP->EC + DP->EC,2060,230720,117420
+HA-DP,512,blind_mask_ciphertexts,CP->DP (offline),1024,172032,87040
+HA-DP,512,blind_hatA,DP->CP (offline),1028,172704,87380
+HA-DP,512,blind_masked_query_u_plus_tpk,EC->DP,513,14504,14421
+HA-DP,512,blind_token_parts,DP->CP,1030,173040,87550
+HA-DP,512,ec_state_z_tpk,EC memory (per blinding factor),2,196,113
+HA-DP,512,ec_bsgs_table,"EC memory (transient, LocalRetrieve)",198,33264,33264
+HA-DP,512,ec_public_params,EC memory (once),1,1515,1432
+HA-DP,512,ec_blind_mask_explicit,"EC memory (per pending token, BlindIssue)",512,14336,14336
+HA-DP,512,ec_blind_mask_seed,"EC memory (once, BlindIssue PRF seed)",1,32,32
